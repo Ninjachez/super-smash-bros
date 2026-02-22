@@ -1,4 +1,4 @@
-# if you're seeing this, i made an error. email me
+# super smash bros
 CLICK THE "CODE" DROPDOWN, THEN DOWNLOAD ZIP!!
 
 
